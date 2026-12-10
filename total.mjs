@@ -1,1 +1,1 @@
-export const total = cents => cents;
+export const total = cents => cents + 25;
