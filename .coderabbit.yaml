@@ -1,4 +1,7 @@
 language: en-US
 reviews:
+  review_status: false
+  high_level_summary: false
+  poem: false
   auto_review:
     enabled: false
